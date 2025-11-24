@@ -141,3 +141,4 @@ That command streams the telemetry and copies the assets into the target directo
 - Extend rules in `gr_das.alerts` or swap the anomaly detector in `gr_das.ai.strategy`.
 - Containerise or deploy the FastAPI app at `gr_das.api`.
 - Explore the Typer CLI source in `gr_das/cli/app.py` to tailor commands for your workflow.
+# gr-das-unified
