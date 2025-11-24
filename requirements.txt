@@ -1,0 +1,17 @@
+pandas
+numpy
+scipy
+scikit-learn
+pydantic>=2
+streamlit
+plotly
+pyarrow
+matplotlib
+fastparquet
+fastapi
+uvicorn
+joblib
+orjson
+pyttsx3
+typer[all]
+rich

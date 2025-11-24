@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gr-das"
+version = "0.1.0"
+description = "GR-DAS Unified Suite — live motorsport telemetry dashboards, analytics, and strategy tools."
+authors = [{name = "GR-DAS Team"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "pydantic>=2",
+    "streamlit",
+    "plotly",
+    "pyarrow",
+    "matplotlib",
+    "fastparquet",
+    "fastapi",
+    "uvicorn",
+    "joblib",
+    "orjson",
+    "pyttsx3",
+    "typer[all]",
+    "rich",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "black", "ruff"]
+
+[project.scripts]
+gr-das = "gr_das.cli.app:app"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

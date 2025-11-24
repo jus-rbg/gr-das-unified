@@ -1,0 +1,13 @@
+{
+  "team_name": "Team Stein",
+  "colors": {
+    "primary": "red",
+    "secondary": "blue",
+    "accent": "black"
+  },
+  "credits": [
+    "Lead Engineers: Saneth W",
+    "Justin A",
+    "Rhain K"
+  ]
+}

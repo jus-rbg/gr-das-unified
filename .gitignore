@@ -1,0 +1,38 @@
+# Bytecode and cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+.pyi-env/
+
+# Tooling / editors
+.env
+.env.*
+.direnv/
+.idea/
+.vscode/
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.eggs/
+pip-wheel-metadata/
+
+# Generated data and outputs
+artifacts/
+exports/
+data/telemetry_live.csv
+data/telemetry_live.parquet
+
+# Generated helpers
+gr-das
+gr-das-unified-source.zip
